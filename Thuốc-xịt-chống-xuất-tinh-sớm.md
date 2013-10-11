@@ -1,0 +1,5 @@
+Thuốc xịt chống xuất tinh sớm là một loại thuốc xuất tinh sớm dạng xịt có tác dụng làm giảm hưng phấn ở đầu dương vật, giúp kéo dài thời gian quan hệ. <a href="http://thuocchuabenhxuattinhsom.com"Thuốc xịt chống xuất tinh sớm</a> không có tác dụng chữa bệnh và chỉ có tác dụng nhất thời trong thời gian sử dụng thuốc. Nếu bạn sắp sinh con thì cũng không nên lạm dụng. Việc tự tìm hiểu rồi mua thuốc ở các shop không có chuyên môn ngành y như hiện nay thì bạn có thể không may mua phải một loại thuốc xịt chống xuất tinh sớm chất lượng thấp. Nếu sử dụng loại này thậm chí có thể ảnh hưởng tới sức khỏe con cái
+
+Khi bạn thấy mình có những triệu chứng của xuất tinh sớm, bạn chưa nên nghĩ ngay tới việc đặt mua bất kỳ loại thuốc nào mà hãy bình tĩnh tìm hiểu nguyên nhân bệnh xuất tinh sớm. Không phải trường hợp nào bị xuất tinh sớm cũng phải dùng thuốc điều trị ngay mà nếu ở vấn đề tâm lý hay căng thẳng thì bạn chỉ cần ăn uống ngủ nghỉ đầy đủ là giảm bớt các hiện tượng trên.
+
+Khi bạn muốn kết hợp với các loại thuốc điều trị, bạn nên áp dụng cả tập luyện và tâm lý, thư giãn chứ không nên hoàn toàn chỉ nghĩ thuốc là thần dược làm được nên tất cả
