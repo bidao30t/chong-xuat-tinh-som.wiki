@@ -1,4 +1,3 @@
-
 Tình trạng suy nhược sinh lực hay rối loạn cương dương (ED-Erectile Dysfunction): Là tình trạng không có khả năng cương cứng cậu nhỏ, hoặc không duy trì được tình trạng cương cứng để đưa dương vật vào âm đạo trong lúc giao hợp do đó không làm thoả mãn được bạn tình.
 
 Nguyên nhân gây ra suy giảm sinh lý 
@@ -31,4 +30,4 @@ Nguyên nhân gây ra suy giảm sinh lý
 - Do cảm xúc âm tính kéo dài như: lo sợ quá mức, người nhà bị bệnh nan y, gia đình lục đục, hay cãi cọ, thường xuyên "cơm không lành, canh không ngọt", con cái hư hỏng, công danh trắc trở, bất mãn với cuộc sống… đa phần người làm việc khuất tất (trộm cắp, giết người, tham ô bớt xén của công…) thường có tâm lý lo sợ, tinh thần bất an dẫn đến mất ngủ, rối loạn tâm - dục vọng có thể dẫn đến liệt dương.
 
 
-Các bạn có thể tham khảo thêm về phương pháp <a href="http://dieutrixuattinhsom.com.vn/p/thac-mac-ve-thuoc-dong-y-tang-cuong-sinh-ly-nam-gioi.ht">]thuoc chua benh yeu sinh ly o nam gioi</a>. Thân chúc bạn đọc sức khỏe.
+Các bạn có thể tham khảo thêm về phương pháp <a href="http://dieutrixuattinhsom.com.vn/p/thac-mac-ve-thuoc-dong-y-tang-cuong-sinh-ly-nam-gioi.ht">thuoc chua benh yeu sinh ly o nam gioi</a>. Thân chúc bạn đọc sức khỏe.
