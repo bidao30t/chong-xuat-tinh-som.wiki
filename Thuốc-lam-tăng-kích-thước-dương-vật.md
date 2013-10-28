@@ -1,0 +1,12 @@
+Kích thước cậu nhỏ con trai là một điều được những các bạn trẻ, đặc biệt nhiều người chưa dục vọng quan hệ với nhau và đang muốn tìm hiểu thêm về chuyện này. Dưới đây là một số thông tin thú vị về độ to cậu nhỏ adam tiêu chuẩn.
+
+Mời các bạn tham khảo thêm về <a href="http://dieutrixuattinhsom.com.vn/p/thuoc-lam-to-duong-vat-dan-ong-hieu-qua-prosolution.htm">lam sao cho duong vat to ra</a>.
+
+Tùy theo mỗi quốc gia mà kích thước cậu bé quý ông khác nhau : dành giải quán quân là Pháp với 15,75 cm và về chót là Hàn Quốc với 9,4 cm (khi cương cứng). Việt Nam được xếp vào rất nhiều quốc gia có độ to, dài của quý trung bình, khá tiêu chuẩn. Chiều dài cậu bé adam Việt Nam khoảng 12.82 cm, vớ độ to của quý khoảng 2,78 cm.
+
+
+Kích thước cậu bé có ảnh hưởng tới việc giao ban gần gũi nhau?, cậu bé to và dài có làm  kết quả tốt hơn đối với việc gần gũi nhau dục vọng, mang lại cực khoái tốt hơn? Bác sỹ Nguyễn Hoài Phong cho biết : theo khảo sát hầu hết các nữ giới đều thích cậu nhỏ quý ông có kích thước của quý trung bình cho tới hơn lớn 1 chút. Kích thước quá khổ không làm họ hài lòng, thậm chí còn gây khó khăn khi mây mưa gần gũi nhau. Ngoài ra nếu của quý cánh mày râu quá ngắn và nhỏ, sẽ ảnh hưởng tơi một phần khoái cảm của chị em, nhưng trước hết là khiến người cánh mày râu luôn tự ti mặc cảm. Một điều thú vị là những adam thích ăn gian kích thước dương vật của chính mình, thí dụ nói 14 cm thay cho 12 cm. Xem cấu trúc cậu nhỏ đàn ông ở đây. <a href="http://dieutrixuattinhsom.com.vn/p/vigrx-plus-thuoc-lam-to-va-dai-duong-vat-hieu-qua.htm">thuoc uong tang kich co duong vat</a>.
+
+Của quý to hay dài sẽ tốt hơn : hầu hết đàn ông nghĩ cậu bé dài sẽ tốt hơn, tuy nhiên nếu 1 của quý chỉ đáp ứng 1 trong 2 yếu tố, dương vật to sẽ làm quý bà khoái cảm hơn, do cọ xát vào thành âm đạo tốt hơn. Tất nhiên 1 dương vật cân đối đủ to và dài sẽ khiến chị em cảm thấy thỏa mã nhất. Kích thước chỉ quyết định 40% sự thành công, sự khéo léo uyển chuyển mới làm lên sự hài lòng ở bạn gái.
+
+Ngoài ra để đạt được có kết quả tốt cao nhất trong dục vọng quan hệ với nhau, tham khảo nghệ thuật dục vọng quan hệ để rút ra rất nhiều bài học đáng quý. Chúc các bạn có những hiểu biết tốt nhất về dương vật con trai.
