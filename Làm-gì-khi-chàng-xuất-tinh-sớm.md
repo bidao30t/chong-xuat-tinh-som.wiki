@@ -12,7 +12,7 @@ Theo Master and Johnson, XTS là tình trạng quý ông xuất tinh trước kh
 
 Nghiên cứu kỹ của Kinsey, nhà nghiên cứu nổi tiếng về sinh lý của Mỹ, từ thập kỷ 50 của thế kỷ trước chứng minh rằng có khoảng 3/4 quý ông xuất tinh trong vòng hai phút qua việc xác định thông tin từ bạn tình của họ, trong khi nếu để tự bản thân họ đánh Giá thì có tới 75% quý ông báo cáo họ xuất tinh trong vòng 10 phút.
 
-Tìm hiểu thêm về [URL=http://thuocchuabenhxuattinhsom.com/p/thuoc-chong-xuat-tinh-som-stimuloid-made-in-usa.htm]uong thuoc gi chong xuat tinh som[/url].
+Tìm hiểu thêm về <a href="http://thuocchuabenhxuattinhsom.com/p/thuoc-chong-xuat-tinh-som-stimuloid-made-in-usa.htm">uong thuoc gi chong xuat tinh som</a>.
 
 Trước kia, người ta đối với rằng xuất tinh sớm có nguyên nhân tâm lý là chủ yếu
 
@@ -36,4 +36,4 @@ Thì nay các nhà khoa học cho rằng xuất tinh sớm do sự rối nhiễu
 
 Các Viên uống và nhóm Thuốc điều trị
 
-Nhóm Viên gây tê tại chỗ như Lidocain, xylocain 10% dùng dạng dung dịch xịt vào quy đầu trước hành sự 5-10 phút cách này tác dụng tương đối tốt đối với những trường hợp, dạng kem bôi thường đóng vào từng tube riêng như (Emla) hay được pha trộn vào trong chất bôi trơn của bao cao su mà mọi người thường biết đến trong các loại bao cao su có Thuốc uống kéo dài chuyện ái ân. <a href="http://thuocchuabenhxuattinhsom.com/p/thuoc-xit-chong-xuat-tinh-som-tot-nhat-pro-long-spray.htm">dung thuoc xit chong xuat tinh som co hai khong</url>.
+Nhóm Viên gây tê tại chỗ như Lidocain, xylocain 10% dùng dạng dung dịch xịt vào quy đầu trước hành sự 5-10 phút cách này tác dụng tương đối tốt đối với những trường hợp, dạng kem bôi thường đóng vào từng tube riêng như (Emla) hay được pha trộn vào trong chất bôi trơn của bao cao su mà mọi người thường biết đến trong các loại bao cao su có Thuốc uống kéo dài chuyện ái ân. <a href="http://thuocchuabenhxuattinhsom.com/p/thuoc-xit-chong-xuat-tinh-som-tot-nhat-pro-long-spray.htm">dung thuoc xit chong xuat tinh som co hai khong</a>.
