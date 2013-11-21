@@ -40,4 +40,4 @@ Nhân sâm có tác dụngtăng cường sinh lực
 Nhân sâm là một cây thuốc quý được rất hầu hết các quốc gia ưa chuộng vì chúng có khả năng  làm tăng sinh lực. cho cánh mày râu cây nhân sâm gây hưng phấn vỏ tuyến thượng thận, kích thích khả năng sinh sản hormone sinh dục testosterone, tăng cường khả năng dục vọng, ngăn chặn bệnh đại tuyến thượng thận, teo thượng thận.
 
 
-<a href="http://play-istanbul.org/]http://play-istanbul.org">http://play-istanbul.org/]http://play-istanbul.org</a>
+http://play-istanbul.org/
