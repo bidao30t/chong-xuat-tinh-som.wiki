@@ -34,6 +34,7 @@ Bài tập theo phương pháp start - stop (bắt đầu và dừng lại) củ
 
 Thì nay các nhà khoa học cho rằng xuất tinh sớm do sự rối nhiễu của hệ thống các receptor và các chất trung gian dẫn truyền Serotonin (Serotonic neurotransmision)
 
-Các Viên uống và nhóm Thuốc điều trị
+Các Viên uống và nhóm Thuốc [xuất tinh sớm](https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung)
 
 Nhóm Viên gây tê tại chỗ như Lidocain, xylocain 10% dùng dạng dung dịch xịt vào quy đầu trước hành sự 5-10 phút cách này tác dụng tương đối tốt đối với những trường hợp, dạng kem bôi thường đóng vào từng tube riêng như (Emla) hay được pha trộn vào trong chất bôi trơn của bao cao su mà mọi người thường biết đến trong các loại bao cao su có Thuốc uống kéo dài chuyện ái ân. <a href="http://thuocchuabenhxuattinhsom.com/p/thuoc-xit-chong-xuat-tinh-som-tot-nhat-pro-long-spray.htm">dung thuoc xit chong xuat tinh som co hai khong</a>.
+
