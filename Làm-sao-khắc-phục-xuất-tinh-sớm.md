@@ -42,3 +42,5 @@ Việc thường xuyên sử dụng thời gian, thức ăn, địa điểm và 
 Tham khảo ý kiến tư vấn của các chuyên gia giao ban học. hầu hết người có chuyên môn sẽ giới thiệu đối với bạn một phương pháp có kết quả tốt cho dù tình trạng xuất tinh sớm đã làm cho dài thêm khá lâu.
 
 Nguồn: <a href="http://dieutrixuattinhsom.com.vn/p/nhung-loai-thuoc-chong-xuat-tinh-som-hieu-qua-nhat.htm">http://dieutrixuattinhsom.com.vn/p/nhung-loai-thuoc-chong-xuat-tinh-som-hieu-qua-nhat.htm</a>.
+
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
