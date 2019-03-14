@@ -31,3 +31,5 @@ Phối hợp được hai yếu tố trên một cách nghệ thuật và nhuầ
 
 
 <a href="http://play-istanbul.org">play-istanbul</a>
+
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
