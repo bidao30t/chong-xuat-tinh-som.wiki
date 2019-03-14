@@ -13,4 +13,4 @@ Avena Sativa: Là có màu xanh lá cây được tinh chế từ yến mạch, 
 
 Nhân sâm:  tăng năng lượng, sức chịu đựng và sức sống. Một trong rất nhiều mục đích sử dụng chính của nó là để cải thiện hiệu suất quan hệ với nhau và ham muốn và để tăng khả năng sinh sản.
 
-Saw Palmetto:  tăng ham muốn gần gũi với nhau, mạnh mẽ và hiệu suất quan hệ với nhau. Nó cũng rất hữu ích đối với sức khỏe tuyến tiền liệt.
+Saw Palmetto:  tăng ham muốn gần gũi với nhau, mạnh mẽ và hiệu suất quan hệ với nhau. Nó cũng rất hữu ích đối với sức khỏe tuyến tiền liệt. https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
