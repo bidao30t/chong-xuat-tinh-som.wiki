@@ -21,7 +21,7 @@ Nên dùng bao cao su loại dày khi quan hệ với nhau (góp phần giảm k
 Nếu không tin dùng bao cao su thì nên lau sạch lượng Power Delay Cream còn dư trên bề mặt da bằng khăn bông, giấy thấm, rửa bằng nước hoặc xà bông sau khi đã thoa kem được 15 – 30 phút để kem tê không ảnh hưởng đến người nữ.
 
 Nên dùng thêm các loại thực phẩm chức năng dinh dưỡng trách nhiệm.
-https://github.com/bidao30t/chong-xuat-tinh-som/wiki/T%C4%83ng-c%C6%B0%E1%BB%9Dng-sinh-l%C3%BD-nam-gi%E1%BB%9Bi
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
 Ngưng thường xuyên sử dụng và rửa sạch Power Delay Cream bằng nước và xà bông nếu thấy có biểu hiện dị ứng tại nơi bôi Kem bôi (mẩn đỏ, ngứa…)
 
 Quay ngược nắp đậy tuýp <a href="http://dieutrixuattinhsom.com.vn/p/tim-hieu-cong-dung-cua-gel-boi-chong-xuat-tinh-som.htm">kem che xuat tinh som</a> để chọc thủng màng bảo vệ đầu ống Gel bôi khi mới tin dùng.
