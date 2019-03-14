@@ -20,7 +20,7 @@ Làm to dương vật bằng thức ăn.
 Chocolate: Đây là thức ăn rất tốt đối với những nam giới đang quan tâm đến việc mở rộng kích cỡ cậu nhỏ lớn hơn. Chocolate sẽ làm tăng lưu lượng máu đến cậu nhỏ và giúp dễ dàng đạt được sự cương cứng, từ đó cải thiện kích cỡ hiện có.
 
 Cá: Các loại cá như cá hồi và cá ngừ có đầy đủ arginine - một axit amin quan trọng giúp phát hành các hormone và làm giãn nở các mạch máu. Điều này dẫn đến lưu lượng máu đến dương vật nhiều hơn, sự cương cứng ấn tượng hơn. Tìm hiểu thêm về: <a href="http://dieutrixuattinhsom.com.vn/p/vigrx-plus-thuoc-lam-to-va-dai-duong-vat-hieu-qua.htm">lam tang kich thuoc cua duong vat</a>.
-
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
 Trái cây: Các loại quả, đặc biệt là quả việt quất và mâm xôi có nhiều chất tránh oxy hóa mạnh mẽ vừa tốt cho sức khỏe nói chung của  đàn bà, vừa là thức ăn tuyệt vời cải thiện kích cỡ dương vật.
 
 Sau khi thực hiện các cách thức trên dương vật của quý cô sẽ mở rộng ra cả về chiều ngang và chiều dài, cương cứng và khỏe hơn. Máy tập tăng kích thước này khá an toàn và không gây bất kỳ tổn thương nào cho quý cô khi khởi động đúng cách và bình thường. Giúp đối với  phái mạnh tự tin hơn trong những lần quan hệ tình dục làm đối với bạn tình cảm thấy thích thú và khoái cảm cực đỉnh hơn.
