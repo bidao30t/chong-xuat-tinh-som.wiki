@@ -18,3 +18,5 @@ Công dụng
 Khắc phục tình trạng xuất tinh sớm làm cho dài thêm thời gian xuất tinh hơn ở nam giới.
 Kéo dài thời gian quan hệ tình dục, tăng sức chịu đựng.
 Tạo hưng phấn đối với nam giới lẫn nữ giới trong tình dục.
+
+https://phongkhamdakhoamientrung.eu.helpdocs.com/y-duoc/dia-chi-dieu-tri-xuat-tinh-som-o-dau-dieu-tri-dut-diem
