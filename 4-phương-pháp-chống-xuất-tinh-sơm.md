@@ -25,3 +25,5 @@ Có rất với mọi các loại Viên được  tìm hiểu để điều tr�
 Ngoài ra, Thuốc Tramadol cũng có thể được thường xuyên sử dụng để chữa trị bệnh này. Theo Tiến sĩ Goldstein, bạn có thể tin dùng loại Thuốc này trước khi quan hệ chăn gối, nó sẽ giúp bạn làm cho dài thêm thời gian xuất tinh. Tuy nhiên, Thuốc uống có thể gây buồn nôn, nôn, khó tiêu, buồn ngủ, khô miệng, ớn lạnh, ra mồ hôi, nhức đầu, và nhiều hơn nữa. Tiến sĩ Sharlip cũng cảnh báo loại Viên này có thể gây nghiện.
 
 Để cải thiện tình trạng trên mà không sợ công dụng phụ của Viên bạn có thể luôn tin tưởng dùng các loại thức ăn hỗ trợ quan hệ cánh mày râu hiện đang có bán trên thị trường.
+
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
