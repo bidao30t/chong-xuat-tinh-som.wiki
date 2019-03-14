@@ -24,3 +24,4 @@ Sự hợp tác của cả chúng ta tình góp phần rất lớn trong chữa 
 Kỹ thuật không dùng Thuốc uống khác là “động tác giao hợp ngắt quãng” cũng tỏ ra khá có kết quả tốt nhưng đòi hỏi người  quý ông phải tập luyện thuần thục.Sau đây là các kỹ thuật được đánh Đơn giá là có hiệu nghiệm.
 
 Cách thức điều trị cũng khá hữu hiệu là “kỹ thuật bóp chặt phần cổ dương vật lúc có cảm giác sắp xuất tinh”. Kỹ thuật này giúp trì hoãn xuất tinh, phải được thực hiện phối hợp nhịp nhàng giữa 2 vợ chồng mới đạt được có kết quả tốt.
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
