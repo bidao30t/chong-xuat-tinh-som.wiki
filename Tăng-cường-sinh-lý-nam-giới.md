@@ -40,4 +40,4 @@ Công dụng:
 
 - Không gây phản ứng phụ. Suy sinh dục do cao máu, tiểu đường vẫn có hữu hiệu.
 
-- Để được tư vấn và mua TPCN chính hãng, liên hệ đơn vị nhập khẩu và phân phối:
+- Để được tư vấn và mua TPCN chính hãng, liên hệ đơn vị nhập khẩu và phân phối: https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
