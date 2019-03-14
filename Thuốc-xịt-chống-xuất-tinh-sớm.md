@@ -3,3 +3,5 @@ Thuốc xịt chống xuất tinh sớm là một loại thuốc xuất tinh s�
 Khi bạn thấy mình có những triệu chứng của xuất tinh sớm, bạn chưa nên nghĩ ngay tới việc đặt mua bất kỳ loại thuốc nào mà hãy bình tĩnh tìm hiểu nguyên nhân bệnh xuất tinh sớm. Không phải trường hợp nào bị xuất tinh sớm cũng phải dùng thuốc điều trị ngay mà nếu ở vấn đề tâm lý hay căng thẳng thì bạn chỉ cần ăn uống ngủ nghỉ đầy đủ là giảm bớt các hiện tượng trên.
 
 Khi bạn muốn kết hợp với các loại thuốc điều trị, bạn nên áp dụng cả tập luyện và tâm lý, thư giãn chứ không nên hoàn toàn chỉ nghĩ thuốc là thần dược làm được nên tất cả
+
+https://github.com/dakhoamientrung/helpdocs/wiki/%C4%90%E1%BB%8Ba-ch%E1%BB%89-%C4%91i%E1%BB%81u-tr%E1%BB%8B-xu%E1%BA%A5t-tinh-s%E1%BB%9Bm---%C4%90a-Khoa-Mi%E1%BB%81n-Trung
