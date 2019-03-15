@@ -58,3 +58,4 @@ Một thời gian luyện tập như thế, tinh thần và cơ thể cánh mày
 
 
 Ghi chú: hàng đêm và những lúc thuận tiện, có thể làm ấm bộ phận sinh dục bằng cách dùng khăn ấm đắp lên bộ phận sinh dục.
+Phương pháp chống xuất tinh sớm: https://phongkhamdakhoamientrung.eu.helpdocs.com/y-duoc/dia-chi-dieu-tri-xuat-tinh-som-o-dau-dieu-tri-dut-diem
